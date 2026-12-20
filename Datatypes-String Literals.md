@@ -12,7 +12,7 @@ To write a Python program to read a string from the user and then print it.
 ````
 men_stepped_on_the_moon=int(input())
 print(men_stepped_on_the_moon)
-
+````
 ## Output
 <img width="481" height="267" alt="Screenshot 2026-12-20 213240" src="https://github.com/user-attachments/assets/ed450316-14b2-4985-95c6-77f4d3a38d5a" />
 
