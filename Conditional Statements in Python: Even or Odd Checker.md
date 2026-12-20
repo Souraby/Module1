@@ -18,7 +18,7 @@ if a%2==0:
     print("EVEN")
 else:
     print("ODD")
-```
+````
 ## Output
 <img width="685" height="276" alt="image" src="https://github.com/user-attachments/assets/5249c6fc-5921-45ca-aa8b-a592783e089d" />
 
